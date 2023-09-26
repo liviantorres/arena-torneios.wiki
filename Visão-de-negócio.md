@@ -1,4 +1,5 @@
 O Arena Torneios é uma plataforma web especializada e abrangente, dedicada exclusivamente à organização e gestão de torneios e campeonatos de futebol. Desenvolvido para simplificar todos os aspectos da administração de competições de futebol, esta plataforma oferece uma solução completa, desde a criação do campeonato até a celebração dos campeões.
+<h1>Principais recursos<h1>
 <ul>
 <li>Criação de Torneios: Organizadores podem facilmente criar torneios de futebol personalizados, especificando o formato do torneio (eliminação simples, grupos, liga, etc.), datas e locais das partidas.</li>
 <li>Registro de Times: Times de futebol interessados podem se inscrever nos torneios com facilidade, fornecendo informações essenciais e, se necessário, efetuando o pagamento de taxas de inscrição.</li>
